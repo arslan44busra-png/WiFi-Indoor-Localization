@@ -1,0 +1,139 @@
+{
+  "source": "https://archive.ics.uci.edu/dataset/422/wireless+indoor+localization",
+  "dataset_id": 422,
+  "license": "CC BY 4.0",
+  "shape": [
+    2000,
+    8
+  ],
+  "columns": [
+    "wifi_1",
+    "wifi_2",
+    "wifi_3",
+    "wifi_4",
+    "wifi_5",
+    "wifi_6",
+    "wifi_7",
+    "room"
+  ],
+  "missing_cells": 0,
+  "duplicate_rows": 0,
+  "duplicate_feature_vectors": 0,
+  "dtypes": {
+    "wifi_1": "int64",
+    "wifi_2": "int64",
+    "wifi_3": "int64",
+    "wifi_4": "int64",
+    "wifi_5": "int64",
+    "wifi_6": "int64",
+    "wifi_7": "int64",
+    "room": "int64"
+  },
+  "rssi_min": {
+    "wifi_1": -74.0,
+    "wifi_2": -74.0,
+    "wifi_3": -73.0,
+    "wifi_4": -77.0,
+    "wifi_5": -89.0,
+    "wifi_6": -97.0,
+    "wifi_7": -98.0
+  },
+  "rssi_max": {
+    "wifi_1": -10.0,
+    "wifi_2": -45.0,
+    "wifi_3": -40.0,
+    "wifi_4": -11.0,
+    "wifi_5": -36.0,
+    "wifi_6": -61.0,
+    "wifi_7": -63.0
+  },
+  "rssi_mean": {
+    "wifi_1": -52.3305,
+    "wifi_2": -55.6235,
+    "wifi_3": -54.964,
+    "wifi_4": -53.5665,
+    "wifi_5": -62.6405,
+    "wifi_6": -80.985,
+    "wifi_7": -81.7265
+  },
+  "rssi_std": {
+    "wifi_1": 11.321676551198811,
+    "wifi_2": 3.417687528727869,
+    "wifi_3": 5.31618612517082,
+    "wifi_4": 11.471982432887101,
+    "wifi_5": 9.105092591816558,
+    "wifi_6": 6.516671581739571,
+    "wifi_7": 6.519812246212534
+  },
+  "class_counts": {
+    "1": 500,
+    "2": 500,
+    "3": 500,
+    "4": 500
+  },
+  "correlation": {
+    "wifi_1": {
+      "wifi_1": 1.0,
+      "wifi_2": -0.0033,
+      "wifi_3": 0.0508,
+      "wifi_4": 0.921,
+      "wifi_5": -0.2449,
+      "wifi_6": 0.7184,
+      "wifi_7": 0.687
+    },
+    "wifi_2": {
+      "wifi_1": -0.0033,
+      "wifi_2": 1.0,
+      "wifi_3": 0.2822,
+      "wifi_4": 0.0146,
+      "wifi_5": 0.2005,
+      "wifi_6": 0.074,
+      "wifi_7": 0.0483
+    },
+    "wifi_3": {
+      "wifi_1": 0.0508,
+      "wifi_2": 0.2822,
+      "wifi_3": 1.0,
+      "wifi_4": 0.0783,
+      "wifi_5": 0.619,
+      "wifi_6": -0.0916,
+      "wifi_7": -0.0731
+    },
+    "wifi_4": {
+      "wifi_1": 0.921,
+      "wifi_2": 0.0146,
+      "wifi_3": 0.0783,
+      "wifi_4": 1.0,
+      "wifi_5": -0.236,
+      "wifi_6": 0.706,
+      "wifi_7": 0.6733
+    },
+    "wifi_5": {
+      "wifi_1": -0.2449,
+      "wifi_2": 0.2005,
+      "wifi_3": 0.619,
+      "wifi_4": -0.236,
+      "wifi_5": 1.0,
+      "wifi_6": -0.416,
+      "wifi_7": -0.3616
+    },
+    "wifi_6": {
+      "wifi_1": 0.7184,
+      "wifi_2": 0.074,
+      "wifi_3": -0.0916,
+      "wifi_4": 0.706,
+      "wifi_5": -0.416,
+      "wifi_6": 1.0,
+      "wifi_7": 0.7232
+    },
+    "wifi_7": {
+      "wifi_1": 0.687,
+      "wifi_2": 0.0483,
+      "wifi_3": -0.0731,
+      "wifi_4": 0.6733,
+      "wifi_5": -0.3616,
+      "wifi_6": 0.7232,
+      "wifi_7": 1.0
+    }
+  }
+}

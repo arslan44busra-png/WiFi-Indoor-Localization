@@ -1,0 +1,42 @@
+{
+  "best_model": "Random Forest",
+  "feature_order": [
+    "wifi_1",
+    "wifi_2",
+    "wifi_3",
+    "wifi_4",
+    "wifi_5",
+    "wifi_6",
+    "wifi_7"
+  ],
+  "feature_min": {
+    "wifi_1": -74.0,
+    "wifi_2": -74.0,
+    "wifi_3": -73.0,
+    "wifi_4": -77.0,
+    "wifi_5": -89.0,
+    "wifi_6": -97.0,
+    "wifi_7": -98.0
+  },
+  "feature_max": {
+    "wifi_1": -10.0,
+    "wifi_2": -45.0,
+    "wifi_3": -40.0,
+    "wifi_4": -11.0,
+    "wifi_5": -36.0,
+    "wifi_6": -61.0,
+    "wifi_7": -63.0
+  },
+  "classes": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "train_samples": 1600,
+  "test_samples": 400,
+  "clean_samples": 2000,
+  "unique_fingerprints": 2000,
+  "dropped_duplicate_rows": 0,
+  "random_state": 42
+}

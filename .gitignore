@@ -1,0 +1,17 @@
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mplconfig/
+.coverage
+.vscode/*.log
+.idea/
+.env
+.env.*
+!.env.example
+*.log
+*.tmp
+Thumbs.db
+Desktop.ini
+
+reports/Proje_Raporu.docx
