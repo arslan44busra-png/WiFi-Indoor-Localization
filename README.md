@@ -66,9 +66,11 @@ UCI dosyası **2.000 × 8** boyutunda doğrulandı; eksik hücre ve özdeş RSSI
 
 Model sadece UCI veri toplama ortamındaki erişim noktaları ve cihaz koşulları için geçerlidir. Başka binalarda ek veri toplamadan genellenebilir olduğu varsayılmaz. RSSI çevre, cihaz ve yönelimle değişebilir. Olasılık kalibrasyonu kesin fiziksel güven ölçüsü değildir.
 
-## Streamlit Community Cloud
+## Canlı demo ve GitHub
 
-Yayınlama bu çalışma kapsamında yapılmaz. Daha sonra repoyu GitHub'a aldıktan sonra Streamlit Community Cloud'da repo, branch ve `app.py` seçin; bağımlılık dosyası olarak `requirements.txt` belirleyin. `models/best_model.joblib`, metadata ve sonuç artefaktlarının repoda bulunması gerekir; ham veri indirimi yalnızca gerektiğinde yapılmalıdır.
+Uygulama Streamlit Community Cloud üzerinde yayımlandı. [WiFiLocate AI canlı demosunu](https://wifilocate-ai.streamlit.app) açabilir, kaynak kodunu [GitHub proje deposunda](https://github.com/arslan44busra-png/WiFi-Indoor-Localization) inceleyebilirsiniz.
+
+Deployment bağımlılıkları `requirements.txt` dosyasında; model, metadata ve sonuç görselleri repodaki `models/` ve `results/` klasörlerindedir.
 
 ## Geliştirici
 
